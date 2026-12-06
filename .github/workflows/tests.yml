@@ -1,5 +1,7 @@
 name: tests
-on: [push]
+on:
+  workflow_dispatch:
+  "push":
 jobs:
   tests:
     runs-on: ubuntu-26.04
